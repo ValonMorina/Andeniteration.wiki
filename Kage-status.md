@@ -1,3 +1,3 @@
 Kage status: 
 
-Victor: III
+Victor: IIII
