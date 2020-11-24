@@ -1,0 +1,3 @@
+Kage status: 
+
+Victor: III
